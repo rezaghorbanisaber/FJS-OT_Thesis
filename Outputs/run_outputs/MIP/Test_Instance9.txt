@@ -1,0 +1,90 @@
+This is the output of Heuristic Solver for Integrated FJSSP-Operators' Scheduling Problem.
+Input file is: Test_Instance9.txt
+Method: MIP_s1
+Seed: 1
+Number of Jobs: 5
+Number of Operations: 25
+Number of Machines: 5
+Number of Operators: 6
+Number of Shifts: 9
+CPU Time: 789.711
+obj: 64
+Best found lower bound:64
+Stop status: optimal
+Solution check: feasible
+Solver gap (best found lower bound and upper bound difference): Not known
+
+
+Final Solution:
+Job	Machine	Operation	Start Time	Finish Time	Shifts
+0	2	0	0	5	0
+0	2	1	5	8	0
+0	1	2	24	27	3
+0	0	3	32	40	4
+0	1	4	56	64	7
+1	4	5	0	5	0
+1	4	6	5	8	0
+1	3	7	10	13	1
+1	1	8	27	32	3
+1	2	9	37	40	4
+2	0	10	0	4	0
+2	3	11	4	7	0
+2	1	12	8	16	1
+2	2	13	31	34	3,4
+2	4	14	56	61	7
+3	3	15	0	4	0
+3	0	16	4	8	0
+3	2	17	34	37	4
+3	2	18	48	57	6,7
+3	4	19	61	64	7
+4	3	20	7	10	0,1
+4	3	21	13	16	1
+4	2	22	24	31	3
+4	3	23	32	48	4,5
+4	0	24	48	56	6
+
+
+Workers Timetabling:
+Worker	Machine	Shift
+0	1	3
+0	2	6
+0	3	0
+1	0	0
+1	2	4
+1	2	7
+2	3	1
+2	3	5
+3	0	4
+3	4	0
+3	4	7
+4	0	6
+4	2	0
+4	2	3
+5	1	1
+5	1	7
+5	3	4
+
+
+Solution History:
+96	2.15745
+72	2.25431
+65	4.65186
+64	5.18485
+
+Bound History:
+49	0.0928834
+50	48.549
+51	54.2509
+52	60.361
+53	68.3909
+54	75.2828
+55	77.3724
+56	81.1832
+57	316.325
+58	361.653
+59	396.295
+60	437.52
+61	543.016
+62	749.555
+63	753.522
+64	789.692

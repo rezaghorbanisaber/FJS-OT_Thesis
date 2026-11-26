@@ -1,0 +1,32 @@
+This is the output of Heuristic Solver for Integrated FJSSP-Operators' Scheduling Problem.
+Input file is: DPpaulli_Schedule4FMS9.txt
+Method: LBBD_s1
+Seed: 1
+Number of Jobs: 15
+Number of Operations: 293
+Number of Machines: 8
+Number of Operators: 16
+Number of Shifts: 74
+CPU Time: 1973.06
+obj: 0
+Best found lower bound:3025
+Method info: checked candidates= 0	cuts= 0	gap= 0.000000	timetable consistent= 0
+Stop status: memory limit
+Solution check: no solution
+Solver gap (best found lower bound and upper bound difference): Not known
+
+
+Final Solution:
+Job	Machine	Operation	Start Time	Finish Time	Shifts
+
+
+Workers Timetabling:
+Worker	Machine	Shift
+
+
+Solution History:
+
+Bound History:
+337	30.907
+2924	108.537
+3025	338.825

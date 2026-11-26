@@ -1,0 +1,144 @@
+This is the output of Heuristic Solver for Integrated FJSSP-Operators' Scheduling Problem.
+Input file is: Test_Instance13.txt
+Method: CP_s1
+Seed: 1
+Number of Jobs: 10
+Number of Operations: 50
+Number of Machines: 10
+Number of Operators: 12
+Number of Shifts: 12
+CPU Time: 3600.09
+obj: 52
+Best found lower bound:26
+Method info: operator intervals= 948	coverage constraints= 1428	workers= 8	branches= 356913422	fails= 168985007
+Stop status: time limit
+Solution check: feasible
+Solver gap (best found lower bound and upper bound difference): Not known
+
+
+Final Solution:
+Job	Machine	Operation	Start Time	Finish Time	Shifts
+0	3	0	0	5	0
+0	1	1	5	13	0,1
+0	3	2	25	30	3
+0	4	3	34	38	4
+0	2	4	51	52	6
+1	2	5	0	5	0
+1	3	6	5	8	0
+1	2	7	24	30	3
+1	4	8	30	34	3,4
+1	9	9	40	41	5
+2	1	10	0	1	0
+2	4	11	1	11	0,1
+2	4	12	24	30	3
+2	3	13	30	34	3,4
+2	2	14	35	40	4
+3	2	15	9	11	1
+3	0	16	24	28	3
+3	2	17	30	35	3,4
+3	9	18	41	45	5
+3	8	19	48	50	6
+4	1	20	1	5	0
+4	2	21	5	9	0,1
+4	2	22	11	12	1
+4	9	23	24	25	3
+4	8	24	25	32	3
+5	7	25	0	5	0
+5	8	26	10	14	1
+5	4	27	38	43	4,5
+5	4	28	43	51	5,6
+5	5	29	51	52	6
+6	8	30	2	3	0
+6	7	31	5	11	0,1
+6	0	32	28	32	3
+6	3	33	34	40	4
+6	2	34	48	51	6
+7	9	35	0	1	0
+7	7	36	11	14	1
+7	6	37	24	29	3
+7	1	38	48	49	6
+7	5	39	49	50	6
+8	8	40	0	2	0
+8	8	41	3	10	0,1
+8	8	42	14	16	1
+8	9	43	25	27	3
+8	9	44	45	50	5,6
+9	9	45	1	3	0
+9	4	46	11	16	1
+9	3	47	24	25	3
+9	9	48	27	32	3
+9	7	49	48	49	6
+
+
+Workers Timetabling:
+Worker	Machine	Shift
+0	1	1
+0	1	8
+0	8	11
+0	9	5
+1	3	0
+1	3	3
+1	3	9
+1	8	6
+2	2	11
+2	4	1
+2	4	5
+2	4	8
+3	4	3
+3	4	6
+3	4	9
+3	7	0
+4	0	9
+4	2	3
+4	2	6
+4	4	0
+5	4	4
+5	8	1
+5	8	7
+5	8	10
+6	1	0
+6	2	9
+6	6	3
+6	7	6
+7	5	6
+7	5	9
+7	8	0
+7	8	3
+8	0	3
+8	6	9
+8	9	0
+8	9	6
+9	1	6
+9	2	0
+9	9	3
+9	9	9
+10	1	7
+10	2	1
+10	2	4
+10	6	10
+11	0	10
+11	2	7
+11	3	4
+11	7	1
+
+
+Solution History:
+84	0.249053
+83	0.368235
+77	0.36827
+74	3.74105
+73	3.82844
+63	3.94365
+61	4.18309
+60	7.61907
+58	7.61912
+57	7.61915
+56	8.01704
+55	8.01708
+54	10.0285
+53	296.422
+52	1710.96
+
+Bound History:
+23	0.0706287
+26	0.898124

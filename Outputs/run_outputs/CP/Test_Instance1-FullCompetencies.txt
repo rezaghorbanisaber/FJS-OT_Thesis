@@ -1,0 +1,83 @@
+This is the output of Heuristic Solver for Integrated FJSSP-Operators' Scheduling Problem.
+Input file is: Test_Instance1-FullCompetencies.txt
+Method: CP_s1
+Seed: 1
+Number of Jobs: 5
+Number of Operations: 25
+Number of Machines: 5
+Number of Operators: 6
+Number of Shifts: 9
+CPU Time: 3600.04
+obj: 57
+Best found lower bound:35
+Method info: operator intervals= 270	coverage constraints= 432	workers= 8	branches= 1121890091	fails= 530377382
+Stop status: time limit
+Solution check: feasible
+Solver gap (best found lower bound and upper bound difference): Not known
+
+
+Final Solution:
+Job	Machine	Operation	Start Time	Finish Time	Shifts
+0	0	0	0	1	0
+0	3	1	7	13	0,1
+0	4	2	17	22	2
+0	4	3	40	41	5
+0	1	4	53	56	6
+1	2	5	0	4	0
+1	4	6	11	17	1,2
+1	4	7	22	32	2,3
+1	2	8	32	38	4
+1	4	9	48	57	6,7
+2	0	10	1	5	0
+2	3	11	32	37	4
+2	4	12	41	48	5
+2	1	13	48	53	6
+2	3	14	55	56	6
+3	3	15	0	6	0
+3	3	16	6	7	0
+3	4	17	8	11	1
+3	3	18	13	16	1
+3	1	19	24	31	3
+4	2	20	4	5	0
+4	0	21	24	32	3
+4	3	22	37	40	4
+4	3	23	48	55	6
+4	3	24	56	57	7
+
+
+Workers Timetabling:
+Worker	Machine	Shift
+0	3	1
+0	3	4
+0	3	7
+1	2	4
+1	4	1
+1	4	7
+2	0	3
+2	1	6
+2	3	0
+3	2	0
+3	3	6
+3	4	3
+4	4	2
+4	4	5
+4	4	8
+5	0	0
+5	1	3
+5	4	6
+
+
+Solution History:
+72	26.6185
+71	27.077
+68	27.3891
+65	27.44
+64	27.4938
+63	27.828
+62	28.4047
+60	28.4047
+58	2749.94
+57	2749.94
+
+Bound History:
+35	0.0194122

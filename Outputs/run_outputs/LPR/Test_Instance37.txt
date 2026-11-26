@@ -1,0 +1,25 @@
+This is the output of Heuristic Solver for Integrated FJSSP-Operators' Scheduling Problem.
+Input file is: Test_Instance37.txt
+Method: LPR_s1
+Seed: 1
+Number of Jobs: 15
+Number of Operations: 75
+Number of Machines: 15
+Number of Operators: 18
+Number of Shifts: 15
+CPU Time: 3.19385
+obj: 0
+Best found lower bound:69.8333
+Method info: LP relaxation MIP_Literature= 61.000000	MIP_New= 69.833333
+Solver gap (best found lower bound and upper bound difference): Not known
+
+
+Final Solution:
+Job	Machine	Operation	Start Time	Finish Time	Shifts
+
+
+Workers Timetabling:
+Worker	Machine	Shift
+
+
+Solution History:

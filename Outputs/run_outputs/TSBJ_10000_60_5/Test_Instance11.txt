@@ -1,0 +1,130 @@
+This is the output of Heuristic Solver for Integrated FJSSP-Operators' Scheduling Problem.
+Input file is: Test_Instance11.txt
+Method: TSBJ_10000_60_5_s1
+Seed: 1
+Number of Jobs: 10
+Number of Operations: 50
+Number of Machines: 10
+Number of Operators: 12
+Number of Shifts: 12
+CPU Time: 3600
+obj: 80
+Best found lower bound:0
+Method info: iterations= 39900990	trajectories= 3985	threads= 1	back jumps= 1997	rounds= 1988
+Stop status: time limit
+Solution check: feasible
+Solver gap (best found lower bound and upper bound difference): Not known
+
+
+Final Solution:
+Job	Machine	Operation	Start Time	Finish Time	Shifts
+0	9	0	0	5	0
+0	8	1	24	32	3
+0	3	2	64	69	8
+0	0	3	72	75	9
+0	3	4	75	80	9
+1	6	5	0	3	0
+1	5	6	3	10	0,1
+1	4	7	32	35	4
+1	3	8	48	64	6,7
+1	6	9	72	77	9
+2	8	10	0	5	0
+2	6	11	5	8	0
+2	4	12	48	56	6
+2	3	13	72	75	9
+2	0	14	75	80	9
+3	8	15	5	12	0,1
+3	1	16	30	37	3,4
+3	4	17	56	59	7
+3	4	18	59	64	7
+3	5	19	64	80	8,9
+4	5	20	0	3	0
+4	9	21	5	15	0,1
+4	2	22	24	40	3,4
+4	1	23	48	56	6
+4	2	24	56	64	7
+5	0	25	13	16	1
+5	1	26	24	30	3
+5	4	27	35	38	4
+5	0	28	48	56	6
+5	6	29	56	64	7
+6	0	30	7	13	0,1
+6	4	31	24	32	3
+6	3	32	69	72	8
+6	8	33	72	77	9
+6	8	34	77	80	9
+7	2	35	0	5	0
+7	2	36	5	8	0
+7	9	37	24	32	3
+7	7	38	35	43	4,5
+7	6	39	48	56	6
+8	0	40	0	7	0
+8	5	41	10	13	1
+8	5	42	13	16	1
+8	7	43	32	35	4
+8	7	44	43	56	5,6
+9	1	45	0	16	0,1
+9	5	46	24	37	3,4
+9	5	47	37	40	4
+9	7	48	72	75	9
+9	7	49	75	80	9
+
+
+Workers Timetabling:
+Worker	Machine	Shift
+0	2	4
+0	3	7
+0	8	0
+1	3	6
+1	6	9
+1	9	0
+1	9	3
+2	2	7
+2	4	4
+2	9	1
+3	6	7
+3	7	4
+3	8	1
+4	1	1
+4	1	4
+4	4	7
+5	4	3
+5	4	6
+5	6	0
+5	8	9
+6	1	3
+6	5	0
+6	5	9
+6	6	6
+7	1	0
+7	5	3
+7	7	6
+7	7	9
+8	1	6
+8	2	0
+8	3	9
+8	8	3
+9	0	1
+9	5	8
+9	7	5
+10	3	8
+10	5	1
+10	5	4
+11	0	0
+11	0	6
+11	0	9
+11	2	3
+
+
+Solution History:
+103	0.000415237
+101	0.000560205
+98	0.000864303
+93	0.000964913
+88	0.00268816
+86	0.367884
+85	1.9256
+83	23.1111
+82	86.8165
+81	152.799
+80	208.454

@@ -1,0 +1,47 @@
+This is the output of Heuristic Solver for Integrated FJSSP-Operators' Scheduling Problem.
+Input file is: sample2.txt
+Method: LBBD_NG_s1
+Seed: 1
+Number of Jobs: 5
+Number of Operations: 64
+Number of Machines: 12
+Number of Operators: 15
+Number of Shifts: 21
+CPU Time: 3600.31
+obj: 0
+Best found lower bound:95
+Method info: checked candidates= 201	cuts= 201	gap= 0.000000	timetable consistent= 0
+Stop status: time limit
+Solution check: no solution
+Solver gap (best found lower bound and upper bound difference): Not known
+
+
+Final Solution:
+Job	Machine	Operation	Start Time	Finish Time	Shifts
+
+
+Workers Timetabling:
+Worker	Machine	Shift
+
+
+Solution History:
+
+Bound History:
+49	1.10087
+50	6.45964
+52	6.70935
+54	15.7295
+55	32.0005
+59	47.4011
+66	63.9888
+73	135.628
+79	149.054
+82	155.016
+86	166.018
+87	166.018
+90	333.734
+91	351.804
+92	358.801
+93	495.64
+94	575.518
+95	605.997

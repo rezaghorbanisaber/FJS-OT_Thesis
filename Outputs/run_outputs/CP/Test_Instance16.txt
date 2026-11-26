@@ -1,0 +1,143 @@
+This is the output of Heuristic Solver for Integrated FJSSP-Operators' Scheduling Problem.
+Input file is: Test_Instance16.txt
+Method: CP_s1
+Seed: 1
+Number of Jobs: 10
+Number of Operations: 50
+Number of Machines: 10
+Number of Operators: 12
+Number of Shifts: 12
+CPU Time: 3600.07
+obj: 74
+Best found lower bound:40
+Method info: operator intervals= 828	coverage constraints= 1152	workers= 8	branches= 735063143	fails= 339378040
+Stop status: time limit
+Solution check: feasible
+Solver gap (best found lower bound and upper bound difference): Not known
+
+
+Final Solution:
+Job	Machine	Operation	Start Time	Finish Time	Shifts
+0	9	0	3	6	0
+0	1	1	21	24	2
+0	0	2	48	52	6
+0	0	3	52	55	6
+0	9	4	69	74	8,9
+1	7	5	0	7	0
+1	4	6	8	11	1
+1	9	7	13	16	1
+1	3	8	49	52	6
+1	6	9	59	62	7
+2	2	10	0	3	0
+2	0	11	6	10	0,1
+2	7	12	10	13	1
+2	5	13	56	62	7
+2	5	14	62	70	7,8
+3	3	15	0	8	0
+3	3	16	8	13	1
+3	5	17	24	40	3,4
+3	9	18	64	69	8
+3	5	19	70	73	8,9
+4	0	20	3	6	0
+4	9	21	6	10	0,1
+4	3	22	13	16	1
+4	6	23	24	31	3
+4	9	24	32	40	4
+5	9	25	0	3	0
+5	9	26	10	13	1
+5	7	27	13	16	1
+5	8	28	24	33	3,4
+5	8	29	48	55	6
+6	1	30	8	11	1
+6	7	31	24	32	3
+6	8	32	33	40	4
+6	3	33	40	49	5,6
+6	6	34	51	59	6,7
+7	0	35	0	3	0
+7	7	36	7	10	0,1
+7	4	37	11	16	1
+7	1	38	32	40	4
+7	1	39	56	64	7
+8	1	40	11	14	1
+8	1	41	14	21	1,2
+8	1	42	40	48	5
+8	6	43	48	51	6
+8	8	44	55	64	6,7
+9	0	45	10	13	1
+9	4	46	24	27	3
+9	4	47	27	40	3,4
+9	2	48	56	69	7,8
+9	2	49	69	72	8
+
+
+Workers Timetabling:
+Worker	Machine	Shift
+0	1	1
+0	1	7
+0	1	10
+0	4	4
+1	3	1
+1	8	11
+1	9	4
+1	9	8
+2	0	10
+2	1	4
+2	6	7
+2	7	1
+3	2	7
+3	4	1
+3	4	10
+3	5	4
+4	4	3
+4	4	9
+4	6	6
+4	7	0
+5	1	2
+5	1	5
+5	5	8
+5	6	11
+6	3	0
+6	3	6
+6	6	3
+6	9	9
+7	8	3
+7	8	7
+7	9	0
+7	9	10
+8	0	0
+8	0	6
+8	1	9
+8	7	3
+9	0	1
+9	5	7
+9	5	10
+9	8	4
+10	0	11
+10	2	8
+10	3	5
+10	9	1
+11	2	0
+11	5	3
+11	5	9
+11	8	6
+
+
+Solution History:
+96	31.3704
+95	33.4496
+93	33.5138
+91	33.5138
+89	33.7441
+88	33.9466
+85	34.5897
+83	35.0367
+80	36.4773
+79	45.936
+77	56.1602
+76	61.7815
+75	63.3608
+74	388.09
+
+Bound History:
+37	0.179106
+40	31.7276

@@ -1,0 +1,97 @@
+instance,set,number,thesis_table,base_instance,jobs,operations,machines,shifts,operators,shift_length,mean_eligible_machines_per_operation,mean_eligible_operators_per_machine,mean_machines_per_operator
+Test_Instance1.txt,T,1,Table results1 (self-generated),,5,25,5,9,6,8,1.92,3.8,3.1667
+Test_Instance2.txt,T,2,Table results1 (self-generated),,5,25,5,9,6,8,1.84,3.8,3.1667
+Test_Instance3.txt,T,3,Table results1 (self-generated),,5,25,5,9,6,8,1.92,5.4,4.5
+Test_Instance4.txt,T,4,Table results1 (self-generated),,5,25,5,9,6,8,2.04,3.6,3.0
+Test_Instance5.txt,T,5,Table results1 (self-generated),,5,25,5,9,6,8,1.88,4.2,3.5
+Test_Instance6.txt,T,6,Table results1 (self-generated),,5,25,5,9,6,8,2.24,3.4,2.8333
+Test_Instance7.txt,T,7,Table results1 (self-generated),,5,25,5,9,6,8,2.0,4.0,3.3333
+Test_Instance8.txt,T,8,Table results1 (self-generated),,5,25,5,9,6,8,1.84,4.6,3.8333
+Test_Instance9.txt,T,9,Table results1 (self-generated),,5,25,5,9,6,8,1.96,4.4,3.6667
+Test_Instance10.txt,T,10,Table results1 (self-generated),,5,25,5,9,6,8,2.08,4.6,3.8333
+Test_Instance11.txt,T,11,Table results1 (self-generated),,10,50,10,12,12,8,1.86,8.5,7.0833
+Test_Instance12.txt,T,12,Table results1 (self-generated),,10,50,10,12,12,8,2.0,6.9,5.75
+Test_Instance13.txt,T,13,Table results1 (self-generated),,10,50,10,12,12,8,2.38,7.9,6.5833
+Test_Instance14.txt,T,14,Table results1 (self-generated),,10,50,10,12,12,8,1.86,7.8,6.5
+Test_Instance15.txt,T,15,Table results1 (self-generated),,10,50,10,12,12,8,1.96,6.2,5.1667
+Test_Instance16.txt,T,16,Table results1 (self-generated),,10,50,10,12,12,8,1.92,6.9,5.75
+Test_Instance17.txt,T,17,Table results1 (self-generated),,10,50,10,12,12,8,2.04,7.0,5.8333
+Test_Instance18.txt,T,18,Table results1 (self-generated),,10,50,10,12,12,8,2.24,7.0,5.8333
+Test_Instance19.txt,T,19,Table results1 (self-generated),,10,50,10,12,12,8,2.0,6.2,5.1667
+Test_Instance20.txt,T,20,Table results1 (self-generated),,10,50,10,12,12,8,1.94,7.6,6.3333
+Test_Instance21.txt,T,21,Table results1 (self-generated),,10,50,10,9,12,8,1.8,6.9,5.75
+Test_Instance22.txt,T,22,Table results1 (self-generated),,10,50,10,9,12,8,1.98,6.7,5.5833
+Test_Instance23.txt,T,23,Table results1 (self-generated),,10,50,10,9,12,8,1.84,5.5,4.5833
+Test_Instance24.txt,T,24,Table results1 (self-generated),,10,50,10,9,12,8,2.08,5.7,4.75
+Test_Instance25.txt,T,25,Table results1 (self-generated),,10,50,10,9,12,8,1.68,6.2,5.1667
+Test_Instance26.txt,T,26,Table results1 (self-generated),,10,50,10,9,12,8,1.96,7.6,6.3333
+Test_Instance27.txt,T,27,Table results1 (self-generated),,10,50,10,9,12,8,2.02,6.1,5.0833
+Test_Instance28.txt,T,28,Table results1 (self-generated),,10,50,10,9,12,8,2.04,6.3,5.25
+Test_Instance29.txt,T,29,Table results1 (self-generated),,10,50,10,9,12,8,2.1,5.8,4.8333
+Test_Instance30.txt,T,30,Table results1 (self-generated),,10,50,10,9,12,8,2.0,6.0,5.0
+Test_Instance31.txt,T,31,Table results1 (self-generated),,15,75,15,15,18,8,2.0533,9.4667,7.8889
+Test_Instance32.txt,T,32,Table results1 (self-generated),,15,75,15,15,18,8,2.0933,8.2,6.8333
+Test_Instance33.txt,T,33,Table results1 (self-generated),,15,75,15,15,18,8,2.1333,10.6667,8.8889
+Test_Instance34.txt,T,34,Table results1 (self-generated),,15,75,15,15,18,8,1.96,7.5333,6.2778
+Test_Instance35.txt,T,35,Table results1 (self-generated),,15,75,15,15,18,8,1.9733,8.9333,7.4444
+Test_Instance36.txt,T,36,Table results1 (self-generated),,15,75,15,15,18,8,2.0267,10.6667,8.8889
+Test_Instance37.txt,T,37,Table results1 (self-generated),,15,75,15,15,18,8,1.9467,11.2,9.3333
+Test_Instance38.txt,T,38,Table results1 (self-generated),,15,75,15,15,18,8,2.12,10.6667,8.8889
+Test_Instance39.txt,T,39,Table results1 (self-generated),,15,75,15,15,18,8,2.0667,10.4,8.6667
+Test_Instance40.txt,T,40,Table results1 (self-generated),,15,75,15,15,18,8,1.84,10.2,8.5
+Test_Instance41.txt,T,41,Table results1 (self-generated),,15,75,15,12,18,8,1.7867,11.2,9.3333
+Test_Instance42.txt,T,42,Table results1 (self-generated),,15,75,15,12,18,8,1.92,9.3333,7.7778
+Test_Instance43.txt,T,43,Table results1 (self-generated),,15,75,15,12,18,8,2.0133,11.7333,9.7778
+Test_Instance44.txt,T,44,Table results1 (self-generated),,15,75,15,12,18,8,2.0,10.6,8.8333
+Test_Instance45.txt,T,45,Table results1 (self-generated),,15,75,15,12,18,8,2.0,12.0,10.0
+Test_Instance46.txt,T,46,Table results1 (self-generated),,15,75,15,12,18,8,2.0267,9.9333,8.2778
+Test_Instance47.txt,T,47,Table results1 (self-generated),,15,75,15,12,18,8,1.7867,8.6667,7.2222
+Test_Instance48.txt,T,48,Table results1 (self-generated),,15,75,15,12,18,8,2.0933,10.8667,9.0556
+Test_Instance49.txt,T,49,Table results1 (self-generated),,15,75,15,12,18,8,2.0667,8.0667,6.7222
+Test_Instance50.txt,T,50,Table results1 (self-generated),,15,75,15,12,18,8,1.9867,9.7333,8.1111
+sample1.txt,S,1,Table L2 (Ghorbani Saber et al. 2023),,5,64,12,21,15,8,1.8125,2.0833,1.6667
+sample2.txt,S,2,Table L2 (Ghorbani Saber et al. 2023),,5,64,12,21,15,8,1.8125,2.0833,1.6667
+sample3.txt,S,3,Table L2 (Ghorbani Saber et al. 2023),,10,128,15,30,19,8,2.25,2.1333,1.6842
+sample4.txt,S,4,Table L2 (Ghorbani Saber et al. 2023),,10,128,15,30,19,8,2.25,2.1333,1.6842
+sample5.txt,S,5,Table L2 (Ghorbani Saber et al. 2023),,15,192,21,30,26,8,3.2812,2.1905,1.7692
+sample6.txt,S,6,Table L2 (Ghorbani Saber et al. 2023),,15,192,21,30,26,8,3.2812,2.1905,1.7692
+sample7.txt,S,7,Table L2 (Ghorbani Saber et al. 2023),,20,256,29,42,35,8,4.3594,2.1379,1.7714
+sample8.txt,S,8,Table L2 (Ghorbani Saber et al. 2023),,20,256,29,42,35,8,4.3594,2.1379,1.7714
+DPpaulli_Schedule4FMS1.txt,DP,1,Table L3 (extended Dauzère-Pérès and Paulli 1997),,10,196,5,80,10,56,1.1276,8.0,4.0
+DPpaulli_Schedule4FMS2.txt,DP,2,Table L3 (extended Dauzère-Pérès and Paulli 1997),,10,196,5,80,10,56,1.6939,8.0,4.0
+DPpaulli_Schedule4FMS3.txt,DP,3,Table L3 (extended Dauzère-Pérès and Paulli 1997),,10,196,5,80,10,56,2.5561,8.0,4.0
+DPpaulli_Schedule4FMS4.txt,DP,4,Table L3 (extended Dauzère-Pérès and Paulli 1997),,10,196,5,80,10,56,1.1276,8.0,4.0
+DPpaulli_Schedule4FMS5.txt,DP,5,Table L3 (extended Dauzère-Pérès and Paulli 1997),,10,196,5,80,10,56,1.6939,8.0,4.0
+DPpaulli_Schedule4FMS6.txt,DP,6,Table L3 (extended Dauzère-Pérès and Paulli 1997),,10,196,5,80,10,56,2.5561,8.0,4.0
+DPpaulli_Schedule4FMS7.txt,DP,7,Table L3 (extended Dauzère-Pérès and Paulli 1997),,15,293,8,74,16,56,1.2423,14.0,7.0
+DPpaulli_Schedule4FMS8.txt,DP,8,Table L3 (extended Dauzère-Pérès and Paulli 1997),,15,293,8,74,16,56,2.4164,14.0,7.0
+DPpaulli_Schedule4FMS9.txt,DP,9,Table L3 (extended Dauzère-Pérès and Paulli 1997),,15,293,8,74,16,56,4.0341,14.0,7.0
+DPpaulli_Schedule4FMS10.txt,DP,10,Table L3 (extended Dauzère-Pérès and Paulli 1997),,15,293,8,74,16,56,1.2423,14.0,7.0
+DPpaulli_Schedule4FMS11.txt,DP,11,Table L3 (extended Dauzère-Pérès and Paulli 1997),,15,293,8,74,16,56,2.4164,14.0,7.0
+DPpaulli_Schedule4FMS12.txt,DP,12,Table L3 (extended Dauzère-Pérès and Paulli 1997),,15,293,8,74,16,56,4.0341,14.0,7.0
+DPpaulli_Schedule4FMS13.txt,DP,13,Table L3 (extended Dauzère-Pérès and Paulli 1997),,20,387,10,79,20,55,1.3385,18.0,9.0
+DPpaulli_Schedule4FMS14.txt,DP,14,Table L3 (extended Dauzère-Pérès and Paulli 1997),,20,387,10,79,20,55,2.9871,18.0,9.0
+DPpaulli_Schedule4FMS15.txt,DP,15,Table L3 (extended Dauzère-Pérès and Paulli 1997),,20,387,10,79,20,55,5.0155,18.0,9.0
+DPpaulli_Schedule4FMS16.txt,DP,16,Table L3 (extended Dauzère-Pérès and Paulli 1997),,20,387,10,79,20,55,1.3385,18.0,9.0
+DPpaulli_Schedule4FMS17.txt,DP,17,Table L3 (extended Dauzère-Pérès and Paulli 1997),,20,387,10,79,20,55,2.9871,18.0,9.0
+DPpaulli_Schedule4FMS18.txt,DP,18,Table L3 (extended Dauzère-Pérès and Paulli 1997),,20,387,10,79,20,55,5.0155,18.0,9.0
+Test_Instance1-FullCompetencies.txt,FC,1,Table FC (full competencies),Test_Instance1.txt,5,25,5,9,6,8,1.92,6.0,5.0
+Test_Instance2-FullCompetencies.txt,FC,2,Table FC (full competencies),Test_Instance2.txt,5,25,5,9,6,8,1.84,6.0,5.0
+Test_Instance3-FullCompetencies.txt,FC,3,Table FC (full competencies),Test_Instance3.txt,5,25,5,9,6,8,1.92,6.0,5.0
+Test_Instance4-FullCompetencies.txt,FC,4,Table FC (full competencies),Test_Instance4.txt,5,25,5,9,6,8,2.04,6.0,5.0
+Test_Instance5-FullCompetencies.txt,FC,5,Table FC (full competencies),Test_Instance5.txt,5,25,5,9,6,8,1.88,6.0,5.0
+Test_Instance6-FullCompetencies.txt,FC,6,Table FC (full competencies),Test_Instance6.txt,5,25,5,9,6,8,2.24,6.0,5.0
+Test_Instance7-FullCompetencies.txt,FC,7,Table FC (full competencies),Test_Instance7.txt,5,25,5,9,6,8,2.0,6.0,5.0
+Test_Instance8-FullCompetencies.txt,FC,8,Table FC (full competencies),Test_Instance8.txt,5,25,5,9,6,8,1.84,6.0,5.0
+Test_Instance9-FullCompetencies.txt,FC,9,Table FC (full competencies),Test_Instance9.txt,5,25,5,9,6,8,1.96,6.0,5.0
+Test_Instance10-FullCompetencies.txt,FC,10,Table FC (full competencies),Test_Instance10.txt,5,25,5,9,6,8,2.08,6.0,5.0
+Test_Instance31-FullCompetencies.txt,FC,31,CP comparison (Section 4.4.2),Test_Instance31.txt,15,75,15,15,18,8,2.0533,18.0,15.0
+Test_Instance32-FullCompetencies.txt,FC,32,CP comparison (Section 4.4.2),Test_Instance32.txt,15,75,15,15,18,8,2.0933,18.0,15.0
+Test_Instance33-FullCompetencies.txt,FC,33,CP comparison (Section 4.4.2),Test_Instance33.txt,15,75,15,15,18,8,2.1333,18.0,15.0
+Test_Instance34-FullCompetencies.txt,FC,34,CP comparison (Section 4.4.2),Test_Instance34.txt,15,75,15,15,18,8,1.96,18.0,15.0
+Test_Instance35-FullCompetencies.txt,FC,35,CP comparison (Section 4.4.2),Test_Instance35.txt,15,75,15,15,18,8,1.9733,18.0,15.0
+Test_Instance36-FullCompetencies.txt,FC,36,CP comparison (Section 4.4.2),Test_Instance36.txt,15,75,15,15,18,8,2.0267,18.0,15.0
+Test_Instance37-FullCompetencies.txt,FC,37,CP comparison (Section 4.4.2),Test_Instance37.txt,15,75,15,15,18,8,1.9467,18.0,15.0
+Test_Instance38-FullCompetencies.txt,FC,38,CP comparison (Section 4.4.2),Test_Instance38.txt,15,75,15,15,18,8,2.12,18.0,15.0
+Test_Instance39-FullCompetencies.txt,FC,39,CP comparison (Section 4.4.2),Test_Instance39.txt,15,75,15,15,18,8,2.0667,18.0,15.0
+Test_Instance40-FullCompetencies.txt,FC,40,CP comparison (Section 4.4.2),Test_Instance40.txt,15,75,15,15,18,8,1.84,18.0,15.0

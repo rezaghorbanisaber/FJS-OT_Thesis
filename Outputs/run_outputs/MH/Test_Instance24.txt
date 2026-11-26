@@ -1,0 +1,119 @@
+This is the output of Heuristic Solver for Integrated FJSSP-Operators' Scheduling Problem.
+Input file is: Test_Instance24.txt
+Method: MH_s1
+Seed: 1
+Number of Jobs: 10
+Number of Operations: 50
+Number of Machines: 10
+Number of Operators: 12
+Number of Shifts: 9
+CPU Time: 3600.02
+obj: 61
+Best found lower bound:0
+Stop status: time limit
+Solution check: feasible
+Solver gap (best found lower bound and upper bound difference): Not known
+
+
+Final Solution:
+Job	Machine	Operation	Start Time	Finish Time	Shifts
+0	6	0	4	7	0
+0	1	1	8	11	1
+0	1	2	13	16	1
+0	8	3	29	34	3,4
+0	5	4	36	39	4
+1	6	5	0	3	0
+1	3	6	6	9	0,1
+1	0	7	9	13	1
+1	0	8	13	16	1
+1	9	9	32	40	4
+2	8	10	11	14	1
+2	8	11	17	21	2
+2	4	12	24	28	3
+2	3	13	32	35	4
+2	9	14	48	56	6
+3	4	15	9	13	1
+3	8	16	14	17	1,2
+3	3	17	24	27	3
+3	0	18	36	40	4
+3	4	19	53	61	6,7
+4	4	20	3	7	0
+4	8	21	8	11	1
+4	0	22	32	35	4
+4	6	23	48	56	6
+4	5	24	56	61	7
+5	9	25	5	8	0
+5	9	26	8	13	1
+5	8	27	21	29	2,3
+5	8	28	34	48	4,5
+5	3	29	56	59	7
+6	9	30	0	5	0
+6	6	31	7	13	0,1
+6	4	32	13	16	1
+6	1	33	40	43	5
+6	7	34	51	61	6,7
+7	4	35	0	3	0
+7	9	36	13	16	1
+7	7	37	43	47	5
+7	7	38	48	51	6
+7	6	39	56	60	7
+8	6	40	13	16	1
+8	2	41	24	29	3
+8	4	42	29	32	3
+8	7	43	40	43	5
+8	1	44	43	48	5
+9	3	45	0	6	0
+9	3	46	9	16	1
+9	3	47	27	32	3
+9	3	48	35	40	4
+9	4	49	48	53	6
+
+
+Workers Timetabling:
+Worker	Machine	Shift
+0	3	8
+0	4	1
+0	7	5
+1	7	7
+1	8	1
+1	8	4
+2	3	1
+2	3	4
+2	3	7
+3	0	1
+3	0	4
+3	5	7
+4	6	8
+4	8	2
+4	8	5
+5	4	6
+5	8	3
+5	9	0
+6	4	0
+6	4	3
+6	6	6
+7	2	3
+7	6	0
+7	9	6
+8	5	4
+8	6	1
+8	6	7
+9	4	7
+9	9	1
+9	9	4
+10	1	1
+10	1	5
+10	1	8
+11	3	0
+11	3	3
+11	7	6
+
+
+Solution History:
+72	1.22523
+69	37.2329
+68	58.6425
+67	133.986
+65	135.677
+64	140.128
+61	228.782

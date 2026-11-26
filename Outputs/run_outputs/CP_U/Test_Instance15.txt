@@ -1,0 +1,145 @@
+This is the output of Heuristic Solver for Integrated FJSSP-Operators' Scheduling Problem.
+Input file is: Test_Instance15.txt
+Method: CP_U_s1
+Seed: 1
+Number of Jobs: 10
+Number of Operations: 50
+Number of Machines: 10
+Number of Operators: 12
+Number of Shifts: 12
+CPU Time: 3600.03
+obj: 57
+Best found lower bound:49
+Method info: operator intervals= 744	unavailability intervals= 120	lower-bound inequalities= 1	workers= 8	branches= 5420133483	fails= 252122567
+Stop status: time limit
+Solution check: feasible
+Solver gap (best found lower bound and upper bound difference): Not known
+
+
+Final Solution:
+Job	Machine	Operation	Start Time	Finish Time	Shifts
+0	2	0	24	29	3
+0	5	1	34	35	4
+0	7	2	38	40	4
+0	8	3	48	54	6
+0	8	4	54	57	6,7
+1	9	5	0	3	0
+1	0	6	3	10	0,1
+1	1	7	29	30	3
+1	2	8	39	40	4
+1	7	9	48	55	6
+2	7	10	0	8	0
+2	4	11	10	11	1
+2	0	12	12	14	1
+2	1	13	24	29	3
+2	2	14	48	57	6,7
+3	0	15	0	3	0
+3	7	16	12	16	1
+3	4	17	24	32	3
+3	6	18	34	38	4
+3	9	19	48	52	6
+4	5	20	0	2	0
+4	7	21	8	12	1
+4	3	22	24	31	3
+4	4	23	51	53	6
+4	6	24	56	57	7
+5	8	25	0	6	0
+5	4	26	6	10	0,1
+5	2	27	29	36	3,4
+5	7	28	36	38	4
+5	0	29	45	55	5,6
+6	4	30	0	5	0
+6	5	31	5	11	0,1
+6	7	32	24	28	3
+6	5	33	28	34	3,4
+6	1	34	48	54	6
+7	6	35	0	7	0
+7	5	36	11	15	1
+7	5	37	24	28	3
+7	6	38	29	34	3,4
+7	4	39	48	51	6
+8	0	40	10	12	1
+8	6	41	24	29	3
+8	7	42	29	36	3,4
+8	5	43	36	40	4
+8	0	44	40	45	5
+9	3	45	0	5	0
+9	8	46	6	7	0
+9	4	47	11	16	1
+9	1	48	30	31	3
+9	2	49	36	39	4
+
+
+Workers Timetabling:
+Worker	Machine	Shift
+0	0	0
+0	0	6
+0	5	9
+0	6	3
+1	6	4
+1	6	7
+1	7	1
+2	2	3
+2	2	6
+2	5	11
+2	7	0
+3	3	10
+3	4	0
+3	5	4
+3	5	7
+4	7	3
+4	7	6
+4	8	0
+4	8	9
+5	1	9
+5	4	3
+5	4	6
+5	6	0
+6	4	1
+6	6	10
+6	7	4
+6	8	7
+7	0	1
+7	2	4
+7	2	7
+7	8	10
+8	3	0
+8	3	3
+8	4	9
+8	8	6
+9	0	5
+9	5	1
+9	6	11
+10	1	3
+10	1	6
+10	1	11
+10	9	0
+11	5	0
+11	5	3
+11	7	9
+11	9	6
+
+
+Solution History:
+87	0.14972
+81	0.23907
+77	0.239097
+76	0.423471
+75	0.473538
+74	0.575055
+72	0.862666
+70	1.11275
+67	1.17268
+66	1.45176
+64	1.45178
+63	1.61531
+62	1.67515
+61	1.99375
+60	17.2814
+59	21.3387
+58	31.2308
+57	82.7772
+
+Bound History:
+29	0.0186287
+49	0.0193922
