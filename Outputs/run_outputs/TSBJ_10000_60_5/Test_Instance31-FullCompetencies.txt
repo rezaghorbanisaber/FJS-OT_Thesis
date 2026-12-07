@@ -10,7 +10,7 @@ Number of Shifts: 15
 CPU Time: 3600
 obj: 75
 Best found lower bound:0
-Method info: iterations= 20948947	trajectories= 2092	threads= 1	back jumps= 1050	rounds= 1042
+Method info: iterations= 24322694	trajectories= 2430	threads= 1	back jumps= 1217	rounds= 1213
 Stop status: time limit
 Solution check: feasible
 Solver gap (best found lower bound and upper bound difference): Not known
@@ -158,18 +158,18 @@ Worker	Machine	Shift
 
 
 Solution History:
-95	0.000871454
-91	0.0011058
-90	0.00130837
-86	0.00203627
-85	0.0101652
-84	0.0265489
-83	0.0398444
-82	0.0494477
-81	0.0571689
-80	0.129272
-79	1.09513
-78	8.89169
-77	10.2383
-76	74.2478
-75	2719.25
+95	0.000747519
+91	0.000953999
+90	0.00112735
+86	0.00174232
+85	0.00849461
+84	0.0222618
+83	0.0334628
+82	0.0416405
+81	0.0482366
+80	0.107837
+79	0.989743
+78	8.10067
+77	9.33621
+76	65.7062
+75	2323.07

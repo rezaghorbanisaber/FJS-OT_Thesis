@@ -35,7 +35,7 @@ The source code is not included in this repository.
 | `T` | `Test_Instance1`–`50` | Table results1 | self-generated; 5 scale categories of 10 instances; shift length 8 |
 | `S` | `sample1`–`8` | Table L2 | Ghorbani Saber et al. (2023); shift length 8 |
 | `DP` | `DPpaulli_Schedule4FMS1`–`18` | Table L3 | FJSP instances 01a–18a of Dauzère-Pérès and Paulli (1997), extended with shifts and operators; shift length 56 (55 for instances 13–18) |
-| `FC` | `Test_Instance<k>-FullCompetencies`, k = 1–10, 31–40 | Table FC (k = 1–10) | instances k of set T in which every operator is qualified for every machine; instances 31–40 are used in the comparison of the CP models (Section 4.4.2) |
+| `FC` | `Test_Instance<k>-FullCompetencies`, k = 1–10, 31–40 | Table FC (k = 1–10) | instances k of set T in which every operator is qualified for every machine; instances 31–40 are additional instances that are not reported in the thesis |
 
 The scale of an instance is written as operations × machines × shifts × operators.
 
@@ -59,9 +59,9 @@ Instances are text files with literal section headers, each followed by its data
 |---|---|---|
 | `MIP` | MIP | P_FJS-OT with the lower-bound inequalities, solved by Gurobi |
 | `LBBD` | LBBD | logic-based Benders decomposition as branch-and-check, cuts on minimal infeasible sets (deletion filter) |
-| `LBBD_NG` | LBBD with no-good cuts | LBBD without cut strengthening (Section 4.4.2) |
+| `LBBD_NG` | LBBD with no-good cuts | LBBD without cut strengthening (Section 4.4.3) |
 | `CP_U` | CP | the CP model of Section 4.2.3 (machine–shift pairs without an operator as unavailability intervals, with the lower-bound inequalities), solved by CP Optimizer |
-| `CP` | CP model of Ghorbani Saber et al. (2024) | the earlier CP model, extended by the horizon constraints and at most one operator per machine and shift (Section 4.4.2) |
+| `CP` | CP model of Ghorbani Saber et al. (2024) | the earlier CP model, extended by the horizon constraints and at most one operator per machine and shift (Section 4.4.3) |
 | `MH` | Matheuristic | LNS, local branching and fix-and-optimize on P_FJS-OTExtended |
 | `TSBJ_10000_60_5` | TS | extended tabu search with back jumps (10 000 iterations without improvement per trajectory, at most 5 stored solutions) |
 | `FJSPEXT` | LBBD (P_FJSPExtended) | P_FJSPExtended solved by Gurobi, for full competencies (Table FC) |

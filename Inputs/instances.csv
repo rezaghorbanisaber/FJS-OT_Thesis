@@ -85,13 +85,13 @@ Test_Instance7-FullCompetencies.txt,FC,7,Table FC (full competencies),Test_Insta
 Test_Instance8-FullCompetencies.txt,FC,8,Table FC (full competencies),Test_Instance8.txt,5,25,5,9,6,8,1.84,6.0,5.0
 Test_Instance9-FullCompetencies.txt,FC,9,Table FC (full competencies),Test_Instance9.txt,5,25,5,9,6,8,1.96,6.0,5.0
 Test_Instance10-FullCompetencies.txt,FC,10,Table FC (full competencies),Test_Instance10.txt,5,25,5,9,6,8,2.08,6.0,5.0
-Test_Instance31-FullCompetencies.txt,FC,31,CP comparison (Section 4.4.2),Test_Instance31.txt,15,75,15,15,18,8,2.0533,18.0,15.0
-Test_Instance32-FullCompetencies.txt,FC,32,CP comparison (Section 4.4.2),Test_Instance32.txt,15,75,15,15,18,8,2.0933,18.0,15.0
-Test_Instance33-FullCompetencies.txt,FC,33,CP comparison (Section 4.4.2),Test_Instance33.txt,15,75,15,15,18,8,2.1333,18.0,15.0
-Test_Instance34-FullCompetencies.txt,FC,34,CP comparison (Section 4.4.2),Test_Instance34.txt,15,75,15,15,18,8,1.96,18.0,15.0
-Test_Instance35-FullCompetencies.txt,FC,35,CP comparison (Section 4.4.2),Test_Instance35.txt,15,75,15,15,18,8,1.9733,18.0,15.0
-Test_Instance36-FullCompetencies.txt,FC,36,CP comparison (Section 4.4.2),Test_Instance36.txt,15,75,15,15,18,8,2.0267,18.0,15.0
-Test_Instance37-FullCompetencies.txt,FC,37,CP comparison (Section 4.4.2),Test_Instance37.txt,15,75,15,15,18,8,1.9467,18.0,15.0
-Test_Instance38-FullCompetencies.txt,FC,38,CP comparison (Section 4.4.2),Test_Instance38.txt,15,75,15,15,18,8,2.12,18.0,15.0
-Test_Instance39-FullCompetencies.txt,FC,39,CP comparison (Section 4.4.2),Test_Instance39.txt,15,75,15,15,18,8,2.0667,18.0,15.0
-Test_Instance40-FullCompetencies.txt,FC,40,CP comparison (Section 4.4.2),Test_Instance40.txt,15,75,15,15,18,8,1.84,18.0,15.0
+Test_Instance31-FullCompetencies.txt,FC,31,not reported in the thesis,Test_Instance31.txt,15,75,15,15,18,8,2.0533,18.0,15.0
+Test_Instance32-FullCompetencies.txt,FC,32,not reported in the thesis,Test_Instance32.txt,15,75,15,15,18,8,2.0933,18.0,15.0
+Test_Instance33-FullCompetencies.txt,FC,33,not reported in the thesis,Test_Instance33.txt,15,75,15,15,18,8,2.1333,18.0,15.0
+Test_Instance34-FullCompetencies.txt,FC,34,not reported in the thesis,Test_Instance34.txt,15,75,15,15,18,8,1.96,18.0,15.0
+Test_Instance35-FullCompetencies.txt,FC,35,not reported in the thesis,Test_Instance35.txt,15,75,15,15,18,8,1.9733,18.0,15.0
+Test_Instance36-FullCompetencies.txt,FC,36,not reported in the thesis,Test_Instance36.txt,15,75,15,15,18,8,2.0267,18.0,15.0
+Test_Instance37-FullCompetencies.txt,FC,37,not reported in the thesis,Test_Instance37.txt,15,75,15,15,18,8,1.9467,18.0,15.0
+Test_Instance38-FullCompetencies.txt,FC,38,not reported in the thesis,Test_Instance38.txt,15,75,15,15,18,8,2.12,18.0,15.0
+Test_Instance39-FullCompetencies.txt,FC,39,not reported in the thesis,Test_Instance39.txt,15,75,15,15,18,8,2.0667,18.0,15.0
+Test_Instance40-FullCompetencies.txt,FC,40,not reported in the thesis,Test_Instance40.txt,15,75,15,15,18,8,1.84,18.0,15.0
